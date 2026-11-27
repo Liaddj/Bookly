@@ -1,18 +1,17 @@
+import mongoose from "mongoose"
+import Service from "../Models/Service.js"
 
+export const getAllServices = async () => {
+        const data = await Service.find()
+        return data
+}
 
+export const createService = async (serviceData) => {
+    const createdService = await Service.create({
+        name: serviceData.name,
+        durationMinutes: serviceData.durationMinutes,
+        price: serviceData.price,
+    })
 
-export const getAllServices = () => {
-    return [
-        {
-            id: 1,
-            name: 'Haircut',
-            durationMinutes: 30
-        },
-        {
-            id: 2,
-            name: 'Beard Trim',
-            durationMinutes: 30
-        }
-    ]
-
+    return createdService
 }

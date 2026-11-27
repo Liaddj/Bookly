@@ -1,0 +1,63 @@
+.home-page {
+    display: grid;
+    gap: var(--spacing);
+
+    &>h1 {
+        justify-self: center;
+        margin-top: 0.7rem;
+        font-weight: bold;
+    }
+
+    .services-grid {
+        display: grid;
+        grid-template-columns:
+            repeat(auto-fit, minmax(240px, 1fr));
+        justify-items: stretch;
+        height: 220px;
+        gap: var(--spacing);
+
+        .service-card {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing);
+
+            padding: 0.8rem;
+            box-shadow: var(--shadow);
+            border-radius: var(--radius);
+            background-color: var(--clr-surface);
+
+            transition: 0.3s ease;
+
+            &:hover {
+                transform: translateY(-4px);
+            }
+
+
+            .service-card-name {
+                font-weight: 600;
+            }
+
+            .service-card-duration {
+                color: rgb(167, 169, 171);
+                font-weight: lighter;
+                font-size: 0.8rem;
+            }
+
+            .service-card-price {
+                color: var(--clr-primary);
+                font-size: larger;
+            }
+
+            .service-card-book-btn {
+                width: 100%;
+                margin-top: auto;
+
+                &:hover {
+                    cursor: pointer;
+                }
+            }
+        }
+
+    }
+
+}

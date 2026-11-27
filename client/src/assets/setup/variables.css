@@ -1,0 +1,13 @@
+:root {
+    --clr-primary: #114bc8;
+    --clr-secondary: #0e141d;
+    --clr-bg: #f8fafc;
+    --clr-error: #dc2626;
+    --clr-success: #16a34a;
+    --clr-surface: #ffffff;
+    --clr-border: #e2e8f0;
+
+    --radius: 7px;
+    --spacing: 16px;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}

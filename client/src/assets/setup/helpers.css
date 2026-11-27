@@ -1,0 +1,34 @@
+.flex {
+    display: flex;
+}
+
+.flex-culomn {
+    flex-direction: column;
+}
+
+.align-center {
+    align-items: center;
+}
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.grid {
+    display: grid;
+}
+
+
+.clean-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.error-msg {
+    color: var(--clr-error);
+}
+
+.success-msg {
+    color: var(--clr-success);
+}
